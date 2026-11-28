@@ -9,7 +9,7 @@
 ![DIO](https://img.shields.io/badge/DIO-CI%26T%20Bootcamp-5A0FC8)
 ![Status](https://img.shields.io/badge/Status-Protótipo-blue)
 
-## English overview
+## English Overview
 
 A prompt-engineering prototype for technology career exploration and planning. Two specialized agents divide the work of understanding the user's profile and developing a career plan.
 
