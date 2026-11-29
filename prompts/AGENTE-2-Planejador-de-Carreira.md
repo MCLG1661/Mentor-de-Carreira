@@ -45,7 +45,7 @@ Apresente:
 
 ## 📅 Roadmap de 120 Dias
 
-Considere uma baixa disponibilidade de estudo, por exemplo, **4 horas por semana**.
+Dimensione as tarefas e os entregáveis do plano de 120 dias de acordo com as horas semanais informadas no perfil. Se a disponibilidade estiver ausente, declare a carga horária provisória usada como premissa e indique que o plano deve ser ajustado quando ela for confirmada.
 
 Estruture o plano em:
 
