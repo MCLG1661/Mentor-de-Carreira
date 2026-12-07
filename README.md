@@ -2,12 +2,12 @@
 
 *Protótipo de sistema multiagente baseado em Prompt Engineering para apoiar a exploração e o planejamento de carreiras em tecnologia.*
 
-![Prompt Engineering](https://img.shields.io/badge/AI-Prompt%20Engineering-8A2BE2)
-![AI Agents](https://img.shields.io/badge/AI-Agent%20Design-412991)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-Career%20Mentor-6C63FF)
-![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-000000?logo=githubcopilot&logoColor=white) 
-![DIO](https://img.shields.io/badge/DIO-CI%26T%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Prot%C3%B3tipo-blue)
+![Prompt Engineering](docs/badges/badge-86c4633078ae62a6df0c.svg)
+![AI Agents](docs/badges/badge-248083318991d6280241.svg)
+![Generative AI](docs/badges/badge-e17add4aeef7510f389f.svg)
+![GitHub Copilot](docs/badges/badge-ded2238e5b74333d2c3e.svg) 
+![DIO](docs/badges/badge-e700ea762eaf7ae38222.svg)
+![Status](docs/badges/badge-f577cd8b84fe292a1160.svg)
 
 ## English Overview
 
