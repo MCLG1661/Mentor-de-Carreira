@@ -7,7 +7,7 @@
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-Career%20Mentor-6C63FF)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub-Copilot-000000?logo=githubcopilot&logoColor=white) 
 ![DIO](https://img.shields.io/badge/DIO-CI%26T%20Bootcamp-5A0FC8)
-![Status](https://img.shields.io/badge/Status-Protótipo-blue)
+![Status](https://img.shields.io/badge/Status-Prot%C3%B3tipo-blue)
 
 ## English Overview
 
